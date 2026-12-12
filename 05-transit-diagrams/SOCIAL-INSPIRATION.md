@@ -66,3 +66,10 @@
 - [Hafenband+، CITYFÖRSTER](https://www.pinterest.com/pin/686587905716610662/) · أربع خرائط متكررة النطاق تبين مراحل تطوير الواجهة. [المشروع](https://cityfoerster.net/projects/framework_plan_hafenband_-555-2.html).
 - [Düsseldorf Mosaic، CITYFÖRSTER](https://www.pinterest.com/pin/802837071092252126/) · نهر بارز وطبقات مراكز ونطاقات تنمية ضمن خريطة واحدة. [المشروع](https://cityfoerster.net/index.php?page=14&id=333&lng=2).
 - [تامبا، The Architecture of Diagrams](https://www.instagram.com/thearchitectureofdiagrams/p/DdSbMXQHJoV/) · شبكة حركة وخريطة للواجهة مع ثلاث مناظير صغيرة توضح مواقع محددة. متابَع، وسُجل إعجاب بالمنشور.
+
+
+### خرائط الحافلات والتقاطعات — 12 ديسمبر 2026
+
+- [Alexandrov Transit Map على Pinterest](https://www.pinterest.com/pin/448460075399847992/): خطوط حافلات ملونة تتجاور في الممر المشترك ثم تتفرع، على خلفية مدينة فاتحة مع مفتاح للمسارات. يفيد في استكشاف تمثيل كثافة الخدمات على طريق واحد ثم انفصالها، مع الاحتفاظ بمفتاح مقروء. نسبة المصمم الأصلي تحتاج تحققاً.
+- [Transportation map — Harshil Panchal على Behance](https://www.behance.net/gallery/151754965/Transportation-map) · [نسخة Pinterest](https://www.pinterest.com/pin/810436895459588029/): تكوين طولي ملون يجمع الماء والجسور والخطوط والعقد والمفتاح، ويفيد عند عرض ترابط محاور المدينة والواجهة البحرية. مرجع أسلوب ولا يمثل بيانات جدة.
+- [Tulsa Arena District transit map على Pinterest](https://www.pinterest.com/pin/1145040274139420623/): قاعدة مدينة رمادية تبرز فوقها مسارات زرقاء وأرجوانية ومفتاح صغير؛ تصلح فكرتها لمقارنة مسارين رئيسيين دون منافسة الخلفية. نسبة المصمم الأصلي تحتاج تحققاً.
