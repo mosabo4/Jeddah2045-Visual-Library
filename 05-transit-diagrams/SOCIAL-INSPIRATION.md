@@ -40,3 +40,14 @@
 - [عشر خرائط، Abhinav Bhardwaj](https://www.instagram.com/p/DXxWqSVkmv1/) · لوحة تعرض خريطة وطبقات لونية وعنوان تحريري جريء. مصدر البيانات غير موضح في المنشور، فتستخدم للإلهام البصري.
 
 تم تسجيل الإعجاب بمنشورات بصمات المترو وطوكيو وبرشلونة وباريس وعشر خرائط، ومتابعة visualized_in وjuan_galeano وabhinavbwj.
+
+### الطرق والحواجز والمقارنة
+
+- [مخطط هامبورغ 2040+](https://www.pinterest.com/pin/828521662736309963/) · إبراز المحاور والعقد على حدود المدينة بخلفية خفيفة. [صفحة Urban Catalyst](https://urbancatalyst.de/projekt/masterplan-magistralen-2040/).
+- [OLIN، Caño Martín Peña](https://www.pinterest.com/pin/499758889914661352/) · خريطة شبكة داكنة تحمل رموز الوسائل ومؤشرات مختصرة. [عرض المشروع](https://worldlandscapearchitect.com/cano-martin-pena-comprehensive-infrastructure-master-plan-olin/).
+- [ديترويت الحالية والمستقبلية](https://www.pinterest.com/pin/316659417524049152/) · خريطتان بالحدود نفسها وأسفل كل واحدة شريط لتركيب استخدامات الأرض. المفتاح يختلف بين الحالتين، ويحتاج تدقيق التصنيفات قبل استنتاج فرق.
+- [توسع ليما 1957–2010](https://www.pinterest.com/pin/427771664585110321/) · صور خرائط متسلسلة على خط زمني مع رسوم مصاحبة. [صفحة المصدر](https://paisajetransversal.org/2015/03/lima-proyectos-urbanos-integrales-pablo-muniz-unceta-peru-autobarrio-planificacion-urbana-planeamiento-ciudad-urbanismo.html).
+- [خريطة شبكة الطرق، Ana Cristina Caballero](https://www.pinterest.com/pin/483011128783274018/) · قاعدة رمادية ووسوم محاور ملونة لقراءة الموقع محليًا. [مشروع المصممة](https://www.behance.net/gallery/72604475/Analysis-plan-of-the-road-network-of-the-Corregimiento).
+- [الوصول للواجهة المائية](https://www.pinterest.com/pin/507217976787583307/) · مقطع مخطط طولي يجمع الطريق والأنشطة وحافة الماء. [المصدر](https://www.archpaper.com/2013/07/waterfront-access/).
+- [مقترح جسر النيل](https://www.pinterest.com/pin/602286150173741139/) · منظور يربط الجسر بالطرفين مع دوائر تكبير الأنشطة. مشروع مسابقة تصوري، مرجع للإخراج. [المشروع](https://www.behance.net/gallery/125121825/Nile-Bridge-Competition).
+
