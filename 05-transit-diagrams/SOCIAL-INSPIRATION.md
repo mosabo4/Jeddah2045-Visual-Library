@@ -59,3 +59,10 @@
 - [باريس، Urban Design Lab](https://www.instagram.com/p/DeXXxvnkh17/) · تعرض اللوحة الظاهرة نطاقات مشي عبر الشبكة ودوائر مسافة مباشرة. وصف المنشور يتحدث عن الدراجات؛ يسجل هذا التباين عند استخدام المرجع.
 
 في الجلسة توبع حساب regional_plan وسُجل الإعجاب بخرائطه وبمنشور النفاذية بعد تحقق الحالة.
+
+### صفحات الأطالس والخرائط المجمّعة
+
+- [خطة ميلانو، Beatrice Bianchet](https://www.pinterest.com/pin/607141593522035786/) · خريطة واسعة مع عمود يحوي رسومات التدخلات ومفتاح الأرقام. [صفحة ثانية](https://www.pinterest.com/pin/607141593522035761/) · [المصممة](https://beatricebianchet.com/PGT-MILANO-2030).
+- [Hafenband+، CITYFÖRSTER](https://www.pinterest.com/pin/686587905716610662/) · أربع خرائط متكررة النطاق تبين مراحل تطوير الواجهة. [المشروع](https://cityfoerster.net/projects/framework_plan_hafenband_-555-2.html).
+- [Düsseldorf Mosaic، CITYFÖRSTER](https://www.pinterest.com/pin/802837071092252126/) · نهر بارز وطبقات مراكز ونطاقات تنمية ضمن خريطة واحدة. [المشروع](https://cityfoerster.net/index.php?page=14&id=333&lng=2).
+- [تامبا، The Architecture of Diagrams](https://www.instagram.com/thearchitectureofdiagrams/p/DdSbMXQHJoV/) · شبكة حركة وخريطة للواجهة مع ثلاث مناظير صغيرة توضح مواقع محددة. متابَع، وسُجل إعجاب بالمنشور.
