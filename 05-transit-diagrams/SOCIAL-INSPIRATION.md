@@ -51,3 +51,11 @@
 - [الوصول للواجهة المائية](https://www.pinterest.com/pin/507217976787583307/) · مقطع مخطط طولي يجمع الطريق والأنشطة وحافة الماء. [المصدر](https://www.archpaper.com/2013/07/waterfront-access/).
 - [مقترح جسر النيل](https://www.pinterest.com/pin/602286150173741139/) · منظور يربط الجسر بالطرفين مع دوائر تكبير الأنشطة. مشروع مسابقة تصوري، مرجع للإخراج. [المشروع](https://www.behance.net/gallery/125121825/Nile-Bridge-Competition).
 
+### المحطات ونفاذية الأحياء
+
+- [Jernbanebyen، Cobe](https://www.pinterest.com/pin/792281759485835746/) · مخطط المنطقة مع مسارات المشي والربط بالمحطات، وأسهم إلى المحيط. [المشروع](https://cobe.dk/projects/jernbanebyen).
+- [Interborough Express، Regional Plan Association](https://www.instagram.com/p/Df5JYGylziI/) · سلسلة خرائط للمحطات المقترحة ومحيط المشي وخطوط الحافلات والدراجات. تصلح لمقارنة وسيلة الوصول الأخيرة لكل محطة.
+- [النفاذية المفلترة، Abhinav Bhardwaj](https://www.instagram.com/p/DduEh8-EkP8/) · منظور يبين مداخل المشاة والسيارات على مستوى حي. مرجع بياني لتفريق أنواع الوصول وإظهار الحواجز المادية.
+- [باريس، Urban Design Lab](https://www.instagram.com/p/DeXXxvnkh17/) · تعرض اللوحة الظاهرة نطاقات مشي عبر الشبكة ودوائر مسافة مباشرة. وصف المنشور يتحدث عن الدراجات؛ يسجل هذا التباين عند استخدام المرجع.
+
+في الجلسة توبع حساب regional_plan وسُجل الإعجاب بخرائطه وبمنشور النفاذية بعد تحقق الحالة.
