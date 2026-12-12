@@ -1,6 +1,6 @@
 # سجل الفرز | الشارتات وتمثيل البيانات
 
-2026-12-12 · فرز موثق لـ42 مادة بينها أشكال مستقلة من المصدر الواحد عند اختلاف مهمة القراءة. اختيرت 15 مرجعًا للتحليل. فُحصت الصفحات ضمن سياق تقريرها، ثم نُقلت قواعد التصميم على عينات اصطناعية.
+2026-12-12 · فرز موثق لـ46 مادة في الجولة الأولى بينها أشكال مستقلة من المصدر الواحد عند اختلاف مهمة القراءة. اختيرت 15 بطاقة في الجولة الأولى وأضيفت بطاقتان في جولة الاتجاه الإبداعي. فُحصت الصفحات ضمن سياق تقريرها، ثم نُقلت قواعد التصميم على عينات اصطناعية.
 
 | البطاقة | المعاينة | زاوية البحث |
 |---|---|---|
@@ -51,5 +51,20 @@
 | اختيار الشكل | [Datawrapper — A friendly guide to choosing a chart type](https://www.datawrapper.de/blog/chart-types-guide) | اختيار الشكل حسب فئة البيانات والمعنى. |
 | تقييم البدائل | [DfT — TAG Appraisal Tables](https://www.gov.uk/government/publications/tag-appraisal-tables-for-presenting-a-business-case) | صيغة جداول موحدة لأدوار الأثر ومرجع المقارنة. |
 | عتبة زمنية | [Conveyal — Single Point Analysis](https://docs.conveyal.com/analysis) | ضبط عتبة الدقائق والمئين ونتيجة الفرص من منشأ واحد. |
+| عدم اليقين | [ONS — Showing uncertainty in charts](https://service-manual.ons.gov.uk/data-visualisation/guidance/showing-uncertainty-in-charts) | أمثلة نطاقات مظللة حول تقدير مركزي، مع بقاء التقدير الموسوم واضحًا. |
+| مقاييس مختلفة | [Datawrapper — Why not to use two axes](https://www.datawrapper.de/blog/dualaxis) | مشكلة مقارنة تشابه منحنيين بمحورين مستقلين، وبدائل اللوحات المتجاورة. |
+| نوافذ الانطلاق | [Conveyal — Methodology](https://docs.conveyal.com/analysis/methodology) | مرجع لتعريف مدخلات الإتاحة والأزمنة المتغيرة تحت نمط التردد والتقويم. |
+| القرب والوصول | [ITDP — Access: What Does It Tell Us?](https://framework.itdp.org/2020/09/11/access-what-does-it-tell-us/) | يميز الوصول إلى فرص زمنية للنقل عن مجرد قرب محطة أو عدد كيلومترات. |
 
 استعلامات البحث غطت `travel time two scenario connected dot plot` و`accessibility by travel threshold` و`transport option appraisal matrix` و«إحصاءات النقل البري» و«مؤشرات الوصول». تُسجّل قراءة المصادر بوسيطها، وتبقى مقاييس كل تقرير مع تعريفه وفترته.
+
+## مراجعة الاختيارات بعد طلب المستخدم
+
+12 ديسمبر 2026، بعد نافذة المرحلة. أربعة أعمال إضافية فُحصت كصور أو لوحات مرئية. راجع [الأساليب الإبداعية](CREATIVE_REFERENCES.md).
+
+| المادة | الرابط | نتيجة الفحص |
+|---|---|---|
+| Chronotrains | [منشور إدنبرة](https://www.instagram.com/chronotrains/p/DgiRlK1kfSd/) | صورة تغلّف خريطة وصول وتسند نطاقًا مرئيًا بزمنين متحقق منهما. [P04-016](../reference-cards/P04-016.md). |
+| Isochronic France | [الصورة المنشورة](https://senseable.mit.edu/trainsofdata/images/isochronic1.jpg) | يغيّر الزمن بعد الموقع عن منشأ. [P04-017](../reference-cards/P04-017.md). |
+| Mini Metros | [Pinterest](https://www.pinterest.com/pin/665055069943038870/) | اختزال هيئة الشبكة إلى بصمة صغيرة. مرجع تمهيدي لمخططات 05. |
+| Ocean & Climate Village | [منشور المصممة](https://www.instagram.com/federicafragapane/p/DgxWoVpiOZ5/) | خريطة طبقية للبحر الأحمر وحركة نوع بحري عبر السويس، مرجع تنضيد للخريطة المجمعة. |
