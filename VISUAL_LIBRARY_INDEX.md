@@ -70,3 +70,4 @@
 - [P05-101 · Interborough Express](reference-cards/P05-101.md): محطات وشبكات مساندة، وربط المراكز بمناطق الوصول.
 - [P05-102 · Beijing New East Station](reference-cards/P05-102.md): العلاقة المكانية بين المحطة والحي والمسارات والأنشطة.
 - [P05-103 · NYC Subway Accessibility](reference-cards/P05-103.md): تطور الوصول مشياً زمنياً على شبكة الشوارع.
+- [P05-104 · Guided Growth، خرونينغن](reference-cards/P05-104.md): مركز واضح ومسارات متنوعة تربطه بالخارج، مع ضرورة فحص قراءة المفتاح.
