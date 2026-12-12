@@ -1,6 +1,6 @@
 # سجل الفرز | تنسيق الشرائح والتصميم التحريري
 
-2026-12-12 · يشمل الفرز الموثق 42 مادة بين شرائح وصفحات وأدلة، منها 14 حالة محللة و28 مرئيًا أو دليلًا مساندًا. عوملت الصفحة كمرئي مستقل عندما قدمت وظيفة عرض مختلفة. لاستكمال البحث في ملفات كثيفة، فُحصت صفحات PDF بحزم مصغرة ثم رُفعت دقة الصفحات المختارة.
+2026-12-12 · يشمل الفرز الموثق 45 مادة بين شرائح وصفحات وأدلة، منها 16 حالة محللة و29 مرئيًا أو دليلًا مساندًا. عوملت الصفحة كمرئي مستقل عندما قدمت وظيفة عرض مختلفة. لاستكمال البحث في ملفات كثيفة، فُحصت صفحات PDF بحزم مصغرة ثم رُفعت دقة الصفحات المختارة.
 
 ## الحالات المحللة
 
@@ -20,6 +20,8 @@
 | [P03-012](../reference-cards/P03-012.md) | [Cities Safer by Design — رسم توضيحي وشرح قريب](https://wri.org.cn/sites/default/files/2022-01/cities-safer-by-design-EN.pdf#page=48) | شريط فصل، رسم رئيس واسع وتعليق، فقرة تعريف قصيرة وصورة حالة في مساحة ثانوية |
 | [P03-013](../reference-cards/P03-013.md) | [MIT Urban Transportation Planning — History of Boston](https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/MIT1_252JF16_Lec2.pdf#page=6) | عنوان زمني ثابت، صورة دليل كبيرة أو عمود تفسير، إسناد بصري لكل صورة |
 | [P03-014](../reference-cards/P03-014.md) | [Garner & Alley — العناوين الاستنتاجية والدليل البصري](https://www.writing.engr.psu.edu/ae_comprehension.pdf#page=8) | جملة دالة بالعنوان، مرئي داعم، مقارنة بتجربة تعليمية |
+| [P03-015](../reference-cards/P03-015.md) | [خطة النقل الشاملة لقطر 2050 — نفس الخريطة في إخراجين لغويين](https://www.mot.gov.qa/sites/default/files/2025-02/Executive%20Summary%20-%20AR_2.pdf#page=68) | عناوين واتجاه قراءة بحسب اللغة، ثبات ترتيب الخريطة واتجاه معالمها، نقل موضع وسم الفصل |
+| [P03-016](../reference-cards/P03-016.md) | [Dubai 2040 Structure Plan — الخريطة الاستراتيجية بجوار شرح](https://dmpmedia.dm.gov.ae/uploads/2024/04/Dubai-2040-Urban-Master-Plan-2040-Executive-Summary-v1.pdf#page=14) | خريطة كبيرة بقرابة ثلثي عرض الصفحة، عمود نص مستقل، انتقال إلى خرائط ومخططات أصغر |
 
 ## العينات والمراجع المساندة
 
@@ -53,6 +55,7 @@
 | قراءة العرض | [Microsoft — PowerPoint Accessibility](https://support.microsoft.com/en-us/accessibility/powerpoint/make-your-powerpoint-presentations-accessible-to-people-with-disabilities) | عناوين مستقلة، ترتيب منطقي، نص بديل، وتحقق من خط واضح وتباين. |
 | صياغة العنوان | [CDC Clear Communication Index User Guide](https://www.cdc.gov/ccindex/pdf/clear-communication-user-guide.pdf#page=8) | مرجع الرسالة الأساسية والتجاور بين النص والمرئي والدعم المباشر للعنوان. |
 | عرض مع إحصاء | [UNECE — Making Data Meaningful Part 2](https://unece.org/statistics/publications/making-data-meaningful-part-2) | دليل عرض أرقام وخرائط ورسوم، مع التركيز على غرض الوسيط والسياق والوحدات. |
+| ملخص خليجي | [Dubai 2040 — Spatial Policies (Layers)](https://dmpmedia.dm.gov.ae/uploads/2024/04/Dubai-2040-Urban-Master-Plan-2040-Executive-Summary-v1.pdf#page=12) | رسم طبقات مكدّسة يضع فئات السياسات في عمود مستقل، ويبيّن حالة تستفيد من شريحة شرح منفصلة للخريطة الجامعة. |
 
 ## حدود الاستكشاف
 
